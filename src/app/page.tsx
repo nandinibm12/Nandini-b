@@ -1,17 +1,9 @@
 "use client";
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDownRight, ArrowUpRight, Copy, Check, Mail, Phone, MapPin, Menu, X, Github, Sparkles } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, MapPin, Menu, X, Sparkles } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 import { ThemeToggle } from "@/components/theme-toggle";
-
-function CopyAction({ value }: { value: string }) {
-  const [done, setDone] = useState(false);
-  async function copy() {
-    try { await navigator.clipboard.writeText(value); setDone(true); window.setTimeout(() => setDone(false), 1600); } catch { setDone(false); }
-  }
-  return <button className="copy-action" onClick={copy} type="button" aria-label="Copy contact detail">{done ? <Check size={15}/> : <Copy size={15}/>}<span>{done ? "COPIED" : "COPY"}</span></button>;
-}
 
 const projectColors = ["#e4f16a", "#f18b70", "#b5b8f6"];
 const skillLabels = portfolio.skillGroups;
