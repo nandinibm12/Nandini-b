@@ -30,7 +30,7 @@ export default function Home() {
         <p className="eyebrow"><span className="eyebrow-line"/> DEVELOPER PORTFOLIO <span className="eyebrow-year">2026</span></p>
         <h1>Building with<br/><em>clarity</em> &amp; purpose<span className="title-period">.</span></h1>
         <p className="hero-role">{portfolio.title}</p><p className="hero-summary">{portfolio.summary}</p>
-        <div className="hero-actions"><a className="button button-primary" href="#work">View projects <ArrowRight size={16}/></a><a className="button button-secondary" href="/resume.pdf" download>Download resume <ArrowDown size={15}/></a></div>
+        <div className="hero-actions"><a className="button button-primary" href="#work">View projects <ArrowRight size={16}/></a><a className="button button-secondary" href="/DOC-20261107-WA0006.pdf" download>Download resume <ArrowDown size={15}/></a></div>
         <div className="hero-location"><MapPin size={14}/> {portfolio.location}</div>
       </motion.div>
       <motion.div className="hero-art" initial={reduce?false:{opacity:0,x:18}} animate={{opacity:1,x:0}} transition={{duration:.8,delay:.12}}>
