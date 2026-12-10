@@ -16,7 +16,7 @@ export function AnomalyHero() {
       <path d="M32 245 L80 229 L128 237 L176 208 L224 218 L272 192 L320 204 L368 179 L416 190 L464 38 L512 158 L560 145 L590 151 L590 265 L32 265 Z" fill="url(#areaGradient)" />
       <motion.path d="M32 245 L80 229 L128 237 L176 208 L224 218 L272 192 L320 204 L368 179 L416 190 L464 38 L512 158 L560 145 L590 151"
         stroke="url(#lineGradient)" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"
-        initial={reduce ? false : { pathLength: 0, opacity: 0.5 }} animate={{ pathLength: 1, opacity: 1 }}
+        initial={reduce ? false : { opacity: 0.35 }} animate={{ opacity: 1 }}
         transition={{ duration: reduce ? 0 : 2.1, ease: "easeInOut" }} />
       <line x1="464" y1="28" x2="464" y2="265" stroke="var(--rose)" strokeDasharray="4 5" opacity=".5" />
       <circle cx="464" cy="38" r="10" fill="var(--rose)" opacity=".12" /><circle cx="464" cy="38" r="4" fill="var(--rose)" />
