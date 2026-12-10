@@ -28,17 +28,17 @@ export default function Home() {
     <section className="hero section-shell" id="home">
       <motion.div className="hero-copy" initial={reduce?false:{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{duration:.65}}>
         <p className="eyebrow"><span className="eyebrow-line"/> DEVELOPER PORTFOLIO <span className="eyebrow-year">2026</span></p>
-        <h1>Building with<br/><em>clarity</em> &amp; purpose<span className="title-period">.</span></h1>
-        <p className="hero-role">{portfolio.title}</p><p className="hero-summary">{portfolio.summary}</p>
+        <h1>I make complex<br/><em>systems</em> make sense<span className="title-period">.</span></h1>
+        <p className="hero-role">{portfolio.title}</p><div className="availability"><span className="availability-dot"/> OPEN TO THE RIGHT OPPORTUNITY <span className="availability-year">BENGALURU · INDIA</span></div><p className="hero-summary">{portfolio.summary}</p>
         <div className="hero-actions"><a className="button button-primary" href="#work">View projects <ArrowRight size={16}/></a><a className="button button-secondary" href="/DOC-20261107-WA0006.pdf" download>Download resume <ArrowDown size={15}/></a></div>
         <div className="hero-location"><MapPin size={14}/> {portfolio.location}</div>
       </motion.div>
       <motion.div className="hero-art" initial={reduce?false:{opacity:0,x:18}} animate={{opacity:1,x:0}} transition={{duration:.8,delay:.12}}>
-        <AnomalyHero/><div className="art-note"><Sparkles size={14}/> A signal worth noticing.</div>
+        <AnomalyHero/><div className="art-note"><Sparkles size={14}/> Finding the signal in the noise.</div>
       </motion.div>
       <a className="scroll-cue" href="#about"><span/> SCROLL TO EXPLORE</a>
     </section>
-    <section className="section-shell content-section about-section" id="about">
+    <div className="capability-ribbon" aria-label="Core technologies"><div className="capability-track"><span>PYTHON</span><i>✳</i><span>SQL</span><i>✳</i><span>FASTAPI</span><i>✳</i><span>CLOUD OPERATIONS</span><i>✳</i><span>LLM WORKFLOWS</span><i>✳</i><span>DOCKER</span><i>✳</i><span>PYTHON</span><i>✳</i><span>SQL</span><i>✳</i><span>FASTAPI</span><i>✳</i><span>CLOUD OPERATIONS</span><i>✳</i><span>LLM WORKFLOWS</span><i>✳</i><span>DOCKER</span></div></div>\n    <section className="section-shell content-section about-section" id="about">
       <SectionHeading index="01" eyebrow="A LITTLE ABOUT ME" title="Curious by nature. Precise by design."/>
       <div className="about-grid"><p className="about-statement">I like turning complex systems into <em>clear, dependable</em> experiences.</p>
         <div className="about-detail"><p>{portfolio.summary}</p><div className="strengths">{portfolio.strengths.map((strength,index)=><span key={strength}><b>{String(index+1).padStart(2,"0")}</b>{strength}</span>)}</div></div>
