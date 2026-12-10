@@ -30,7 +30,7 @@ export default function Home() {
         <div className="cover-meta"><span><i/> AVAILABLE FOR OPPORTUNITIES</span><span>01 — 05 / INTRODUCTION</span></div>
         <div className="cover-grid">
           <div className="cover-copy">
-            <p className="cover-kicker">HELLO, I'M NANDINI B MATHAPATI</p>
+            <p className="cover-kicker">HELLO, I&apos;M NANDINI B MATHAPATI</p>
             <h1>Make it<br/><em>work.</em><br/>Make it<br/><span className="outline-word">matter.</span></h1>
             <div className="cover-bottom"><p>{portfolio.title}. I build dependable software, investigate messy systems and turn data into decisions.</p><a className="resume-link" href="/DOC-20261107-WA0006.pdf" download>DOWNLOAD RESUME ↗</a><a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDownRight size={25}/></a></div>
           </div>
@@ -40,7 +40,7 @@ export default function Home() {
             <div className="art-disc"><span>N</span><i/></div>
             <div className="art-cross cross-a"/><div className="art-cross cross-b"/>
             <div className="art-stamp">CURIOUS<br/>BY DEFAULT<br/><b>✳</b></div>
-            <div className="art-coordinate">15° 51' N<br/>74° 30' E</div>
+            <div className="art-coordinate">15° 51′ N<br/>74° 30′ E</div>
             <div className="art-caption">A PRACTICE IN<br/>MAKING SENSE.</div>
           </div>
         </div>
@@ -85,7 +85,7 @@ export default function Home() {
       <section className="contact-section" id="contact">
         <div className="contact-topline"><span>06 / THE NEXT CHAPTER</span><Sparkles size={18}/></div>
         <h2>Good work<br/>starts with a<br/><em>conversation.</em></h2>
-        <p className="contact-intro">Have a role, a challenge or an interesting problem? I'd like to hear about it.</p>
+        <p className="contact-intro">Have a role, a challenge or an interesting problem? I&apos;d like to hear about it.</p>
         <div className="contact-links"><a href={`mailto:${portfolio.email}`}><span>EMAIL</span><b>{portfolio.email}</b><ArrowUpRight/></a><a href={`tel:${portfolio.phone}`}><span>PHONE</span><b>{portfolio.phone}</b><ArrowUpRight/></a><div><span>LOCATION</span><b>{portfolio.location}</b><MapPin/></div></div>
         <footer className="folio-footer"><a href="#home">N<span>.</span></a><span>BUILT WITH INTENTION · 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
       </section>
