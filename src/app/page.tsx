@@ -29,7 +29,7 @@ export default function Home() {
       <motion.div className="hero-copy" initial={reduce?false:{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{duration:.65}}>
         <p className="eyebrow"><span className="eyebrow-line"/> DEVELOPER PORTFOLIO <span className="eyebrow-year">2026</span></p>
         <h1>I make complex<br/><em>systems</em> make sense<span className="title-period">.</span></h1>
-        <p className="hero-role">{portfolio.title}</p><div className="availability"><span className="availability-dot"/> OPEN TO THE RIGHT OPPORTUNITY <span className="availability-year">BENGALURU · INDIA</span></div><p className="hero-summary">{portfolio.summary}</p>
+        <p className="hero-role">{portfolio.title}</p><div className="availability"><span className="availability-dot"/> OPEN TO THE RIGHT OPPORTUNITY <span className="availability-year">KALABURGI · INDIA</span></div><p className="hero-summary">{portfolio.summary}</p>
         <div className="hero-actions"><a className="button button-primary" href="#work">View projects <ArrowRight size={16}/></a><a className="button button-secondary" href="/DOC-20261107-WA0006.pdf" download>Download resume <ArrowDown size={15}/></a></div>
         <div className="hero-location"><MapPin size={14}/> {portfolio.location}</div>
       </motion.div>
