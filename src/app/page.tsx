@@ -12,7 +12,7 @@ export default function Home() {
   const reduce = useReducedMotion();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSkill, setActiveSkill] = useState<string | null>(null);
-  const nav = [{ label: "INDEX", href: "#home" }, { label: "PROFILE", href: "#profile" }, { label: "WORK", href: "#work" }, { label: "TOOLKIT", href: "#toolkit" }, { label: "CONTACT", href: "#contact" }];
+  const nav = [{ label: "INDEX", href: "#home" }, { label: "PROFILE", href: "#profile" }, { label: "WORK", href: "#work" }, { label: "TOOLKIT", href: "#toolkit" }, { label: "EDUCATION", href: "#education" }, { label: "CONTACT", href: "#contact" }];
   const filteredProjects = portfolio.projects.filter((p) => !activeSkill || (p.skills as readonly string[]).includes(activeSkill));
   return <main className="folio" id="home">
     <aside className="side-rail">
@@ -32,7 +32,7 @@ export default function Home() {
           <div className="cover-copy">
             <p className="cover-kicker">HELLO, I'M NANDINI B MATHAPATI</p>
             <h1>Make it<br/><em>work.</em><br/>Make it<br/><span className="outline-word">matter.</span></h1>
-            <div className="cover-bottom"><p>{portfolio.title}. I build dependable software, investigate messy systems and turn data into decisions.</p><a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDownRight size={25}/></a></div>
+            <div className="cover-bottom"><p>{portfolio.title}. I build dependable software, investigate messy systems and turn data into decisions.</p><a className="resume-link" href="/DOC-20261107-WA0006.pdf" download>DOWNLOAD RESUME ↗</a><a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDownRight size={25}/></a></div>
           </div>
           <div className="cover-art" aria-label="Abstract geometric composition">
             <div className="art-index">FIG. 001 <span>THINK / BUILD / REFINE</span></div>
