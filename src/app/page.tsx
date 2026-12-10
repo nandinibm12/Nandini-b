@@ -48,7 +48,7 @@ export default function Home() {
     <section className="section-shell content-section education-section" id="education">
       <SectionHeading index="03" eyebrow="THE LEARNING CURVE" title="Grounded in learning."/>
       <div className="education-layout"><p className="education-intro">A steady progression of study, experimentation and building.</p><div className="education-timeline">
-        <svg className="vine" viewBox="0 0 40 500" preserveAspectRatio="none" aria-hidden="true"><motion.path d="M20 0 C2 65 38 105 20 165 S2 260 20 330 S38 420 20 500" fill="none" stroke="var(--sage)" strokeWidth="1.5" strokeLinecap="round" initial={reduce?false:{pathLength:0}} whileInView={{pathLength:1}} viewport={{once:true}} transition={{duration:1.8}}/></svg>
+        <svg className="vine" viewBox="0 0 40 500" preserveAspectRatio="none" aria-hidden="true"><motion.path d="M20 0 C2 65 38 105 20 165 S2 260 20 330 S38 420 20 500" fill="none" stroke="var(--sage)" strokeWidth="1.5" strokeLinecap="round" initial={reduce?false:{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{duration:1.8}}/></svg>
         {portfolio.education.map((item,index)=><motion.article className="education-item" key={item.degree} initial={reduce?false:{opacity:0,x:12}} whileInView={{opacity:1,x:0}} viewport={{once:true,amount:.4}} transition={{delay:index*.1,duration:.45}}>
           <span className="timeline-node"/><div className="education-main"><span className="education-period">{item.period}</span><h3>{item.degree}</h3><p>{item.institution}</p></div><span className="education-result">{item.result}</span>
         </motion.article>)}
